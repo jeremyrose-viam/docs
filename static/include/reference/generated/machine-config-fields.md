@@ -283,6 +283,7 @@ The `maintenance` object accepts:
 
 - `maintenance_allowed_key` (`string`): Key in the sensor's readings whose boolean value says whether maintenance is allowed. [Details](/reference/viam-server/#maintenance-window).
 - `sensor_name` (`string`): Full name of the sensor whose reading decides whether maintenance is allowed, such as `rdk:component:sensor/sensor1`. [Details](/reference/viam-server/#maintenance-window).
+- `follow_part` (`{address, auth}`): Not yet described.
 
 ## viam-agent settings (`agent`) {#agent}
 
