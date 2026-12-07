@@ -282,7 +282,8 @@ Decides when `viam-server` may apply configuration updates, based on a sensor re
 The `maintenance` object accepts:
 
 - `maintenance_allowed_key` (`string`): Key in the sensor's readings whose boolean value says whether maintenance is allowed. [Details](/reference/viam-server/#maintenance-window).
-- `sensor_name` (`string`): Full name of the sensor whose reading decides whether maintenance is allowed, such as `rdk:component:sensor/sensor1`. [Details](/reference/viam-server/#maintenance-window).
+- `sensor_name` (`string`): Full name of the sensor whose reading decides whether maintenance is allowed, such as `rdk:component:sensor/sensor1`; ignored when `follow_part` is set. [Details](/reference/viam-server/#maintenance-window).
+- `follow_part` (`{address, auth}`): Another part to follow instead of a sensor, given as an object with that part's `address` and `auth`, in the same form as a remote. [Details](/fleet/manage-versions/#follow-another-parts-maintenance-window).
 
 ## viam-agent settings (`agent`) {#agent}
 
