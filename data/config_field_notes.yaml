@@ -262,16 +262,11 @@ fields:
     meaning: Address, in `host:port` form, of an OTLP collector that receives trace spans over gRPC.
     link: monitor/tracing.md#enable-tracing-on-a-machine
   maintenance.sensor_name:
-    meaning: Full name of the sensor whose reading decides whether maintenance is allowed, such as `rdk:component:sensor/sensor1`;
-      ignored when `follow_part` is set.
+    meaning: Full name of the sensor whose reading decides whether maintenance is allowed, such as `rdk:component:sensor/sensor1`.
     link: reference/viam-server.md#maintenance-window
   maintenance.maintenance_allowed_key:
     meaning: Key in the sensor's readings whose boolean value says whether maintenance is allowed.
     link: reference/viam-server.md#maintenance-window
-  maintenance.follow_part:
-    meaning: Another part to follow instead of a sensor, given as an object with that part's `address`
-      and `auth`, in the same form as a remote.
-    link: fleet/manage-versions.md#follow-another-parts-maintenance-window
   cloud.id:
     meaning: ID of this machine part.
     status: cloud

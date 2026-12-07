@@ -1,7 +1,7 @@
 {
   "_generated_by": "scripts/generate_config_index.py; do not edit by hand",
   "sources": {
-    "rdk": "3c4d232e9d8c6e954dd68dd8eeb522bd8a51de4a",
+    "rdk": "b24ec33da257937eb20d42e28d16c3b7416d62f0",
     "app": "50019331382a430813f689772c4928e4541caf12"
   },
   "top_level": [
@@ -1020,13 +1020,6 @@
           "shape": "string",
           "sources": [
             "app",
-            "rdk"
-          ]
-        },
-        {
-          "name": "follow_part",
-          "shape": "{address, auth}",
-          "sources": [
             "rdk"
           ]
         }
